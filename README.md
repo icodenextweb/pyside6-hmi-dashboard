@@ -21,7 +21,7 @@ This repository serves as an architectural overview and case study of the system
 <img width="1920" height="1020" alt="hmi screen" src="https://github.com/user-attachments/assets/364a242f-f958-44d2-a3f3-27ab941e1578" />
 
 2.Hardware Connection Module managing dynamic COM ports and Serial Baud Rates:-
-<img width="1920" height="1020" alt="hmi_connection" src="https://github.com/user-attachments/assets/35c3e271-23b7-45cd-8bb4-67b6d4d6ae31" />
+<img width="1917" height="1012" alt="hmi-1" src="https://github.com/user-attachments/assets/aa8d6745-5064-486a-8f61-ad14eae4b823" />
 
 
 #Engineering Challenges Solved:- 
