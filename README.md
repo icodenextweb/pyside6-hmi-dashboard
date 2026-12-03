@@ -18,7 +18,8 @@ This repository serves as an architectural overview and case study of the system
 
 #System Interface:-
 1.Industrial HMI Dashboard for Steam Sterilizer Application showing real-time Chamber and Jacket metrics:-
-<img width="1896" height="977" alt="hmi-2" src="https://github.com/user-attachments/assets/b9991ecf-56f6-42fa-923b-c2d95bcc4130" />
+<img width="1897" height="1000" alt="hmi3" src="https://github.com/user-attachments/assets/da963f18-e54c-4e16-9f5b-df857a319bf7" />
+
 
 2.Hardware Connection Module managing dynamic COM ports and Serial Baud Rates:-
 <img width="1917" height="1012" alt="hmi-1" src="https://github.com/user-attachments/assets/aa8d6745-5064-486a-8f61-ad14eae4b823" />
